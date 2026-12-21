@@ -3,9 +3,9 @@
     "phone-voice@puru.local": {
       "updates": [
         {
-          "version": "0.3.3",
-          "update_link": "https://raw.githubusercontent.com/puru1997/phone-voice/main/phone-voice-0.3.3.xpi",
-          "update_hash": "sha256:70e076acb292feb7994165d1093465e83b96e72b6558eede1e55ba806e62de3e",
+          "version": "0.3.4",
+          "update_link": "https://raw.githubusercontent.com/puru1997/phone-voice/main/phone-voice-0.3.4.xpi",
+          "update_hash": "sha256:116d1e9c7d5ac1df9ccae8f83d7c5970065abec72e1f0943ee286441906cf47f",
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
